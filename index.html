@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reaction Time Test</title>
+  <meta name="description" content="How fast are your reflexes? Wait for green, click as fast as you can, and get your average over 5 tries.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    #box { width: min(560px, 92vw); height: 300px; border-radius: 16px; border: 0; color: #fff; font-size: 1.6rem; font-weight: 700;
+           display: grid; place-items: center; text-align: center; padding: 20px; user-select: none; cursor: pointer; }
+    #box.idle { background: #2747a8; } #box.wait { background: #b23a48; } #box.go { background: #2e9e6a; }
+    #box.early { background: #6b4a1e; } #box.result { background: #2a2f3c; }
+    #tries { display: flex; gap: 10px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body>
+  <h1>Reaction Time Test</h1>
+  <p class="how">Click the box to begin. Wait for it to turn green, then click as fast as you can. Clicking too early doesn't count.</p>
+  <div class="hud">Try <b id="n">0/5</b> Best average <b id="best">-</b></div>
+  <button id="box" class="idle">Click to start</button>
+  <div id="tries"></div>
+  <script src="game.js"></script>
+</body>
+</html>
